@@ -1,3 +1,3 @@
 Ideas:  Krome
 
-JS
+[JS](https://github.com/weolopez/kitty-ui/wiki/JS)
